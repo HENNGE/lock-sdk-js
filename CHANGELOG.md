@@ -1,5 +1,13 @@
 # @hennge/lock-sdk-js
 
+## 1.1.1
+
+### Patch Changes
+
+- [#49](https://github.com/HENNGE/lock-sdk-js/pull/49) [`d55bcfc`](https://github.com/HENNGE/lock-sdk-js/commit/d55bcfc10b99694420835348b36f8b75117f350c) Thanks [@hennge-renovate](https://github.com/apps/hennge-renovate)! - Update zod version
+
+- [#43](https://github.com/HENNGE/lock-sdk-js/pull/43) [`f1127ba`](https://github.com/HENNGE/lock-sdk-js/commit/f1127ba0de538cfcdf3df98a7bb277f2686f0cbf) Thanks [@hennge-renovate](https://github.com/apps/hennge-renovate)! - Update @swc/core, modifies browser bundle internal Map/Set helpers
+
 ## 1.1.0
 
 ### Minor Changes
