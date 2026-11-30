@@ -25,6 +25,7 @@
 		"lint": "biome lint",
 		"check": "biome check",
 		"fix": "biome check --write --unsafe",
+		"changeset": "changeset",
 		"prepublishOnly": "pnpm build",
 		"release": "pnpm changeset publish",
 		"test": "vitest",
@@ -60,7 +61,7 @@
 		"vitest": "5.1.1"
 	},
 	"dependencies": {
-		"zod": "4.6.6"
+		"zod": "4.6.7"
 	},
 	"engines": {
 		"node": ">=24.0.0"
