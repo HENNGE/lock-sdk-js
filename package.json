@@ -25,6 +25,7 @@
 		"lint": "biome lint",
 		"check": "biome check",
 		"fix": "biome check --write --unsafe",
+		"changeset": "changeset",
 		"prepublishOnly": "pnpm build",
 		"release": "pnpm changeset publish",
 		"test": "vitest",
