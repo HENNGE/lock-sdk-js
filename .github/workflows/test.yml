@@ -4,7 +4,7 @@ on:
   pull_request:
 
 jobs:
-  quality:
+  quality-matrix:
     name: quality (Node ${{ matrix.node-version }})
     runs-on: ubuntu-latest
     strategy:
@@ -27,3 +27,16 @@ jobs:
         run: pnpm test
       - name: Build
         run: pnpm build
+
+  quality:
+    name: quality
+    needs: quality-matrix
+    if: ${{ always() }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Verify matrix result
+        run: |
+          if [[ "${{ needs.quality-matrix.result }}" != "success" ]]; then
+            echo "Quality checks did not pass for every Node.js version."
+            exit 1
+          fi
