@@ -52,7 +52,7 @@
 		"@changesets/changelog-github": "2.0.1",
 		"@changesets/cli": "3.1.0",
 		"@swc/core": "1.16.22",
-		"@types/node": "26.6.11",
+		"@types/node": "26.6.12",
 		"@vitest/coverage-v8": "5.1.2",
 		"publint": "0.3.25",
 		"tsdown": "0.23.8",
